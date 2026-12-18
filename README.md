@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there! I'm Nethra 👋
 
-<!--
-**naabiie/naabiie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 BE Computer Science and Engineering student.
+- 💡 Interested in Full-Stack Development and Software Engineering.
+- 🚀 Passionate about learning new technologies and building projects.
+- 🎤 A singer who enjoys exploring extracurricular activities.
+- 🌱 Always curious and eager to improve my technical and creative skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Programming Languages & Technologies
+
+- C
+- Python
+- Java
+- HTML
+- CSS
+- SQL
+
+### 📚 Currently Learning
+
+- Full-Stack Web Development
+- Data Structures and Algorithms
+- Git & GitHub
+- Software Development
+
+### 🤝 Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/nethra-pp-51bba237b/
+- GitHub: https://github.com/naabiie
+
+---
+
+⭐ Thanks for visiting my profile!
