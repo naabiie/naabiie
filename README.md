@@ -39,12 +39,10 @@ A collection of Java programming exercises covering fundamental concepts and pro
 - Explore software engineering concepts.
 - Contribute to collaborative projects.
 
-
-### 🤝 ### 🤝 Let's Connect!
+ ### 🤝 Let's Connect!
 
 - LinkedIn:https://www.linkedin.com/in/nethra-pp-51bba237b/
 - GitHub: https://github.com/naabiie
-
 
 ---
 
