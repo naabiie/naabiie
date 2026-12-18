@@ -24,10 +24,27 @@
 - Git & GitHub
 - Software Development
 
-### 🤝 Connect With Me
+### 💻 Featured Projects
+
+**Java-Problems**
+
+A collection of Java programming exercises covering fundamental concepts and problem-solving.
+
+[View Repository](https://github.com/naabiie/Java-Problems)
+
+### 🎯 Goals
+
+- Strengthen problem-solving skills.
+- Build real-world web development projects.
+- Explore software engineering concepts.
+- Contribute to collaborative projects.
+
+
+### 🤝 ### 🤝 Let's Connect!
 
 - LinkedIn:https://www.linkedin.com/in/nethra-pp-51bba237b/
 - GitHub: https://github.com/naabiie
+
 
 ---
 
